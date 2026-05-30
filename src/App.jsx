@@ -24,8 +24,6 @@ const App = () => {
     setTask(copytask)
   }
 
-
-
   return (
     <div className="h-screen lg:flex bg-black text-white">
       <form
